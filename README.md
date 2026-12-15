@@ -1,16 +1,18 @@
-## Hi there 👋
+### Masoud Ghasemi Dehkordi
 
-<!--
-**MrRobot1370/MrRobot1370** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer in Salzburg, Austria. I write C++ for 3D scanners: production test and calibration
+software, real-time computer vision, and deep-learning models from PyTorch training to C++ inference
+(ONNX Runtime, CUDA, TensorRT).
 
-Here are some ideas to get you started:
+**Public projects**
+- [Build Weather](https://github.com/MrRobot1370/build-weather): shows where C++ build time goes.
+  Each source file becomes a rectangle in a treemap, sized and coloured by its compile cost, live
+  during a parallel build or afterwards. Also ranks headers by their total cost across all translation
+  units, and compares builds. C++20 / Qt 6, CI.
+- [Waterflood Studio](https://github.com/MrRobot1370/waterflood-studio): Windows desktop tool for
+  designing and monitoring waterfloods. The reservoir physics lives in a plain C++ library, tested
+  against published worked examples. C++20 / Qt 6, CI, releases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work is in private repositories (employer and personal projects).
+
+[LinkedIn](https://www.linkedin.com/in/masoud-ghasemi-dehkordi/)
